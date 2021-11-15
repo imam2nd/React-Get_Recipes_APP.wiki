@@ -1,0 +1,1 @@
+![](https://alice-random.s3.ap-southeast-1.amazonaws.com/alice+frontend/alice_fe_architecture.png)
